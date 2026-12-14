@@ -1,5 +1,7 @@
 # PortRoyale2mod
 
+**[Port Royale 2 Community Patch on ModDB](https://www.moddb.com/mods/port-royale-2-community-patch)**
+
 Modding tools for Port Royale 2 (GOG 1.1.2.3): CPR archive extraction and
 AIM image viewing/editing. Everything is pure Python 3.7+ stdlib unless
 noted otherwise.
